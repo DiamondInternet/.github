@@ -9,12 +9,12 @@ Native first. Private by architecture. Honest by design. AI where it earns its p
 
 | | App | What it does | |
 |---|---|---|---|
-| <img src="assets/planetear-v2.png" width="48" alt=""> | **[PlanetEar: God's Eye View](https://apps.apple.com/app/id6806842539)** | Live aircraft, ships, satellites, the ISS, earthquakes, weather and 80,000+ public cameras on a 3D Earth. Free, no account. | [About](https://github.com/diamond-internet/gods-eye-view-ios) · [Site](https://planetear.app) |
-| <img src="assets/reel-vision-board-ios.png" width="48" alt=""> | **[Reel Vision Board](https://apps.apple.com/app/id6754887556)** | AI vision boards and reels of you living your dream life, with your own face in them. | [About](https://github.com/diamond-internet/reel-vision-board-ios) · [Site](https://reelvisionboard.app) |
-| <img src="assets/matterscope-ios.png" width="48" alt=""> | **[MatterScope](https://apps.apple.com/app/id6806818363)** | Molecules, atoms, nuclei and quarks in interactive 3D, with the full periodic table. Offline. | [About](https://github.com/diamond-internet/matterscope-ios) · [Site](https://matterscope.diamondinternet.co.uk) |
-| <img src="assets/sliced-body-v2.png" width="48" alt=""> | **[Sliced Body](https://apps.apple.com/app/id6806840594)** | Human anatomy in cross-section from real CT and MRI scans, slice by slice. Offline. | [About](https://github.com/diamond-internet/sliced-body-ios) · [Site](https://slicedbody.diamondinternet.co.uk) |
-| <img src="assets/tubetrainer-ios.png" width="48" alt=""> | **[TubeTrainer](https://apps.apple.com/app/id6810706343)** | A fast, private gym log with your favourite YouTube coaching beside every set. | [About](https://github.com/diamond-internet/tubetrainer-ios) · [Site](https://tubetrainer.app) |
-| <img src="assets/xrpmaxi-ios.png" width="48" alt=""> | **[XRP Maxi](https://apps.apple.com/app/id6811199514)** | Your XRP stack, XRPL account rank, a live payment-corridor globe, whale watch and news. Read-only. | [About](https://github.com/diamond-internet/xrpmaxi-ios) · [Site](https://xrpmaxi.app) |
+| <img src="assets/planetear-v2.png" width="48" alt=""> | **[PlanetEar: God's Eye View](https://apps.apple.com/app/id6806842539)** | Live aircraft, ships, satellites, the ISS, earthquakes, weather and 80,000+ public cameras on a 3D Earth. Free, no account. | [About](https://github.com/diamondinternet/gods-eye-view-ios) · [Site](https://planetear.app) |
+| <img src="assets/reel-vision-board-ios.png" width="48" alt=""> | **[Reel Vision Board](https://apps.apple.com/app/id6754887556)** | AI vision boards and reels of you living your dream life, with your own face in them. | [About](https://github.com/diamondinternet/reel-vision-board-ios) · [Site](https://reelvisionboard.app) |
+| <img src="assets/matterscope-ios.png" width="48" alt=""> | **[MatterScope](https://apps.apple.com/app/id6806818363)** | Molecules, atoms, nuclei and quarks in interactive 3D, with the full periodic table. Offline. | [About](https://github.com/diamondinternet/matterscope-ios) · [Site](https://matterscope.diamondinternet.co.uk) |
+| <img src="assets/sliced-body-v2.png" width="48" alt=""> | **[Sliced Body](https://apps.apple.com/app/id6806840594)** | Human anatomy in cross-section from real CT and MRI scans, slice by slice. Offline. | [About](https://github.com/diamondinternet/sliced-body-ios) · [Site](https://slicedbody.diamondinternet.co.uk) |
+| <img src="assets/tubetrainer-ios.png" width="48" alt=""> | **[TubeTrainer](https://apps.apple.com/app/id6810706343)** | A fast, private gym log with your favourite YouTube coaching beside every set. | [About](https://github.com/diamondinternet/tubetrainer-ios) · [Site](https://tubetrainer.app) |
+| <img src="assets/xrpmaxi-ios.png" width="48" alt=""> | **[XRP Maxi](https://apps.apple.com/app/id6811199514)** | Your XRP stack, XRPL account rank, a live payment-corridor globe, whale watch and news. Read-only. | [About](https://github.com/diamondinternet/xrpmaxi-ios) · [Site](https://xrpmaxi.app) |
 
 All six are free to download, built in Swift, and collect no personal data.
 
@@ -22,10 +22,10 @@ All six are free to download, built in Swift, and collect no personal data.
 
 | App | What it does | |
 |---|---|---|
-| **[GuestAssistant](https://guestassistant.app)** | An AI concierge for short-term rental hosts, built from your listing URL in minutes. | [Open app](https://guestassistant.app) · [About](https://github.com/diamond-internet/guestassistant) |
-| **[Phona](https://phona.app)** | AI voice and text assistants for websites, Airbnb properties and businesses. | [Open app](https://phona.app) · [About](https://github.com/diamond-internet/phona) |
-| **[Lila AI](https://lilaai.app)** | A pay-as-you-go AI pronunciation coach and live tutor for 97 languages. | [Open app](https://lilaai.app) · [About](https://github.com/diamond-internet/lila-ai) |
-| **[Autopilot SEO](https://autopilotseo.app)** | Audit any website in minutes, with AI fix recommendations and keyword tracking. | [Open app](https://autopilotseo.app) · [About](https://github.com/diamond-internet/autopilot-seo) |
+| **[GuestAssistant](https://guestassistant.app)** | An AI concierge for short-term rental hosts, built from your listing URL in minutes. | [Open app](https://guestassistant.app) · [About](https://github.com/diamondinternet/guestassistant) |
+| **[Phona](https://phona.app)** | AI voice and text assistants for websites, Airbnb properties and businesses. | [Open app](https://phona.app) · [About](https://github.com/diamondinternet/phona) |
+| **[Lila AI](https://lilaai.app)** | A pay-as-you-go AI pronunciation coach and live tutor for 97 languages. | [Open app](https://lilaai.app) · [About](https://github.com/diamondinternet/lila-ai) |
+| **[Autopilot SEO](https://autopilotseo.app)** | Audit any website in minutes, with AI fix recommendations and keyword tracking. | [Open app](https://autopilotseo.app) · [About](https://github.com/diamondinternet/autopilot-seo) |
 
 ## About these repositories
 
