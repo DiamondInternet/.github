@@ -1,3 +1,5 @@
+<p align="center"><a href="https://diamondinternet.co.uk"><img src="assets/header.png" alt="Diamond Internet: we build iOS apps and web apps" width="100%"></a></p>
+
 <h1 align="center">Diamond Internet</h1>
 <p align="center"><b>We design and build native iOS apps and web apps in the United Kingdom.</b><br>
 Native first. Private by architecture. Honest by design. AI where it earns its place.</p>
