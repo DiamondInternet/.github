@@ -22,10 +22,10 @@ All six are free to download, built in Swift, and collect no personal data.
 
 | App | What it does | |
 |---|---|---|
-| **[GuestAssistant](https://guestassistant.app)** | An AI concierge for short-term rental hosts, built from your listing URL in minutes. | [About](https://github.com/diamond-internet/guestassistant) |
-| **[Phona](https://phona.app)** | AI voice and text assistants for websites, Airbnb properties and businesses. | [About](https://github.com/diamond-internet/phona) |
-| **[Lila AI](https://lilaai.app)** | A pay-as-you-go AI pronunciation coach and live tutor for 97 languages. | [About](https://github.com/diamond-internet/lila-ai) |
-| **[Autopilot SEO](https://autopilotseo.app)** | Audit any website in minutes, with AI fix recommendations and keyword tracking. | [About](https://github.com/diamond-internet/autopilot-seo) |
+| **[GuestAssistant](https://guestassistant.app)** | An AI concierge for short-term rental hosts, built from your listing URL in minutes. | [Open app](https://guestassistant.app) · [About](https://github.com/diamond-internet/guestassistant) |
+| **[Phona](https://phona.app)** | AI voice and text assistants for websites, Airbnb properties and businesses. | [Open app](https://phona.app) · [About](https://github.com/diamond-internet/phona) |
+| **[Lila AI](https://lilaai.app)** | A pay-as-you-go AI pronunciation coach and live tutor for 97 languages. | [Open app](https://lilaai.app) · [About](https://github.com/diamond-internet/lila-ai) |
+| **[Autopilot SEO](https://autopilotseo.app)** | Audit any website in minutes, with AI fix recommendations and keyword tracking. | [Open app](https://autopilotseo.app) · [About](https://github.com/diamond-internet/autopilot-seo) |
 
 ## About these repositories
 
